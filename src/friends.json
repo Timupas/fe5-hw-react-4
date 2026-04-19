@@ -1,0 +1,33 @@
+
+[
+  {
+    "avatar": "https://cdn-icons-png.freepik.com/512/4139/4139977.png",
+    "name": "Mango",
+    "isOnline": true,
+    "id": 1812
+  },
+  {
+    "avatar": "https://cdn-icons-png.freepik.com/512/4139/4139951.png",
+    "name": "Kiwi",
+    "isOnline": false,
+    "id": 1137
+  },
+  {
+    "avatar": "https://cdn-icons-png.freepik.com/512/4140/4140050.png",
+    "name": "Ajax",
+    "isOnline": true,
+    "id": 1213
+  },
+  {
+    "avatar": "https://cdn-icons-png.freepik.com/512/4140/4140042.png",
+    "name": "Jay",
+    "isOnline": true,
+    "id": 1714
+  },
+  {
+    "avatar": "https://cdn-icons-png.freepik.com/512/3751/3751371.png",
+    "name": "Poly",
+    "isOnline": false,
+    "id": 1284
+  }
+]

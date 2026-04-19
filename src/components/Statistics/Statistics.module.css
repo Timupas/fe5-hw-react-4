@@ -1,0 +1,50 @@
+.statistics {
+  width: 320px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 4px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  margin: 0;
+  padding: 18px 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #6b6f76;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.statList {
+  list-style: none;
+  display: flex;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  flex: 1;
+  padding: 12px 0;
+  color: #ffffff;
+}
+
+.label {
+  display: block;
+  font-size: 12px;
+  opacity: 0.95;
+}
+
+.percentage {
+  display: block;
+  margin-top: 6px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.item:nth-child(1) { background: #55c6ff; }
+.item:nth-child(2) { background: #a546ff; }
+.item:nth-child(3) { background: #ff5a6a; }
+.item:nth-child(4) { background: #27c6c1; }
